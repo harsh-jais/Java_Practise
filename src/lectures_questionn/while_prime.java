@@ -1,20 +1,26 @@
+package lectures_questionn;
+
 import java.util.Scanner;
 
-public class prime_number {
+public class while_prime {
     public static void main(String[] args) {
+
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
+        int c = 1;
         boolean flag = true;
-        for (int i = 1; i < n ; i++)
-            if (n % i == 0) {
+        while (c<=n){
+            if (n%c==0){
                 flag = false;
+                c++;
                 break;
             }
-        if (!flag){  // flag  == true
+        }
+        if (flag==false){
             System.out.println("it is not a prime number");
         }
         else {
-            System.out.println("it is a prime number");
+            System.out.println("it is  a prime number");
         }
     }
 }
