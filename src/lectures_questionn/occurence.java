@@ -16,7 +16,7 @@ public class occurence {
         System.out.println("occure to find" + " " + occ);
         int count = 0;
 
-        for (int i = 0 ; i <= num;i++){
+        for (int i = 1 ; i <= num;i++){
             if (num%10 == occ){   // it gives the last digit
                 count++;
             }
