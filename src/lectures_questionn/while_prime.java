@@ -7,20 +7,20 @@ public class while_prime {
 
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        int c = 1;
+        int c = 2;
         boolean flag = true;
         while (c<=n){
             if (n%c==0){
                 flag = false;
-                c++;
                 break;
             }
+            c++;
         }
-        if (flag==false){
+        if (flag == false){
             System.out.println("it is not a prime number");
         }
         else {
-            System.out.println("it is  a prime number");
+            System.out.println("it is a prime number");
         }
     }
 }
