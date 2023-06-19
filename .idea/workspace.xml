@@ -4,43 +4,56 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d7551815-d89f-4935-9293-6a731a9c99cb" name="Changes" comment="TILL FUNCTION">
-      <change afterPath="$PROJECT_DIR$/src/Prep/Automorphic.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Prep/StringLength.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Prep/ToggleString.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/aisehi.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/arrev.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/finding.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/search.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/String/pallindrome.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/String/print.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/Array_store.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/ArraylistExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/araylistinput.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/arr.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/arrmethod.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/arrrev.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/arrrrec.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/arrsimrever.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/mav.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/multidimension.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/multiinput.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/sqap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/swap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lectures/method/flaggg.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/multiarrayinputoutput.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/naam.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/primee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/stuffs/armsss.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/stuffs/fact.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/stuffs/hunder.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/stuffs/oddev.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/stuffs/palindormenu.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/stuffs/pall.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/switcha.java" afterDir="false" />
+    <list default="true" id="d7551815-d89f-4935-9293-6a731a9c99cb" name="Changes" comment="TILL FUNCTION//&#10;lineqar search">
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day2_18June/Automorphic_Number.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day2_18June/PerfectNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day2_18June/PerfectSquare.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day2_18June/harshad.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/Armsstrong.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/FActorial.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/Factoof.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/GreatesofTwoNUmber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/GreatestThreenumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/N_naturalnumbersum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/Pallidrome.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/Positiveornegative.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/PrimeNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/PrimeNumberinrange.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/ReverseOfaNUmber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/StrongNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/SumofNumberinGivenRange.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/SumofdigitsofaNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/evenorodd.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/fiboon.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/leapyear.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/perfectnumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/power.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Prep/Day_1_11jUne/primefactor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/countt.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/factorial.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/Evendigita.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/Revsiion/EvenDigital.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/Revsiion/Searchin2DArrays.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/Revsiion/maxin2dArrays.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/Revsiion/maxnumbe.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/Searchin2DArrays.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/SearchinString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/Searchinrange.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/maximum_number.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/maxin2dArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/maxwealth.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/minimumnumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/minin2darraY.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/LInear_search/twosum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/ArrYREVERSE.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lectures/arrays/swapping.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/re.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/stuffs/arrrev.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/stuffs/strong_number.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/trash.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lectures_questionn/prime_number.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/lectures_questionn/prime_number.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/lectures_questionn/while_prime.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/lectures_questionn/while_prime.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/primee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/primee.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -78,51 +91,13 @@
     &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
 }</component>
-  <component name="RunManager" selected="Application.search">
-    <configuration name="Automorphic" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Prep.Automorphic" />
-      <module name="Harsh Java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Prep.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="StringLength" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Prep.StringLength" />
-      <module name="Harsh Java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Prep.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="ToggleString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Prep.ToggleString" />
-      <module name="Harsh Java" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Prep.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="arr" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="lectures.arrays.arr" />
+  <component name="RunManager" selected="Application.ArrYREVERSE">
+    <configuration name="ArrYREVERSE" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lectures.arrays.ArrYREVERSE" />
       <module name="Harsh Java" />
       <extension name="coverage">
         <pattern>
@@ -134,8 +109,41 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="search" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="lectures.LInear_search.search" />
+    <configuration name="EvenDigital" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lectures.LInear_search.Revsiion.EvenDigital" />
+      <module name="Harsh Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="lectures.LInear_search.Revsiion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="swapping" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lectures.arrays.swapping" />
+      <module name="Harsh Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="lectures.arrays.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="trash" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="trash" />
+      <module name="Harsh Java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="twosum" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="lectures.LInear_search.twosum" />
       <module name="Harsh Java" />
       <extension name="coverage">
         <pattern>
@@ -149,11 +157,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.search" />
-        <item itemvalue="Application.ToggleString" />
-        <item itemvalue="Application.StringLength" />
-        <item itemvalue="Application.Automorphic" />
-        <item itemvalue="Application.arr" />
+        <item itemvalue="Application.ArrYREVERSE" />
+        <item itemvalue="Application.swapping" />
+        <item itemvalue="Application.EvenDigital" />
+        <item itemvalue="Application.twosum" />
+        <item itemvalue="Application.trash" />
       </list>
     </recent_temporary>
   </component>
@@ -194,7 +202,21 @@
       <option name="project" value="LOCAL" />
       <updated>1675792524741</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="TILL FUNCTION">
+      <created>1682246206593</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1682246206593</updated>
+    </task>
+    <task id="LOCAL-00006" summary="TILL FUNCTION//&#10;lineqar search">
+      <created>1682246253617</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1682246253617</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -212,6 +234,28 @@
     <MESSAGE value="type converison" />
     <MESSAGE value="type converison type promotion and prime numbe program" />
     <MESSAGE value="TILL FUNCTION" />
-    <option name="LAST_COMMIT_MESSAGE" value="TILL FUNCTION" />
+    <MESSAGE value="TILL FUNCTION//&#10;linear search" />
+    <MESSAGE value="TILL FUNCTION//&#10;lineqar search" />
+    <option name="LAST_COMMIT_MESSAGE" value="TILL FUNCTION//&#10;lineqar search" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/lectures/LInear_search/minimumnumber.java</url>
+          <line>9</line>
+          <properties class="lectures.LInear_search.minimumnumber" method="mini">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/countt.java</url>
+          <line>4</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
